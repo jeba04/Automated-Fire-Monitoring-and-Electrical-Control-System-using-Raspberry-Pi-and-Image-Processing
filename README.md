@@ -1,0 +1,1 @@
+# Automated-Fire-Monitoring-and-Electrical-Control-System-using-Raspberry-Pi-and-Image-Processing
